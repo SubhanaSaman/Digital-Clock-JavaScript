@@ -1,0 +1,35 @@
+body{
+ 
+ background-image: linear-gradient(rgb(66, 56, 58),rgb(209, 174, 209));
+ background-repeat:no-repeat ;
+ background-attachment:fixed ;
+
+}
+.main{
+    margin: auto;
+    width: 50%;
+    text-align: center;
+
+}
+.second{
+   width: 90px; 
+   height: 90px;
+  border: 2px solid salmon;
+  margin: auto;
+  border-radius: 50%;
+  padding:50px;
+  font-size: 20px;
+  font-weight: bold;
+  background-image: linear-gradient(pink,purple);
+
+  
+}
+h1{
+      margin-top:150px ;
+      color: rgb(42, 18, 65);
+      font-size: 40px;
+}
+
+
+
+
